@@ -1,0 +1,11 @@
+pack.name=Ruby Ore RP
+pack.description=Resource pack for Ruby Ore
+tile.rubyore:ruby_ore.name=Ruby Ore
+item.rubyore:ruby_sword=Ruby Sword
+
+item.rubyore:ruby_boots=Ruby Boots
+item.rubyore:ruby_chestplate=Ruby Chestplate
+item.rubyore:ruby_helmet=Ruby Helmet
+item.rubyore:ruby_leggings=Ruby Leggings
+
+item.rubyore:ruby=Rubi

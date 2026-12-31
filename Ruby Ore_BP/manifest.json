@@ -1,0 +1,63 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "pack.name",
+        "description": "pack.description",
+        "uuid": "fd7313e5-c780-41fd-b446-25ff50ed8497",
+        "version": [
+            1,
+            0,
+            0
+        ],
+        "min_engine_version": [
+            1,
+            26,
+            70
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "60a5e024-e5ce-4276-b36d-462804d1fcb7",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        },
+        {
+            "type": "script",
+            "language": "javascript",
+            "uuid": "8a030084-b466-443b-91fc-000bf009824c",
+            "version": [
+                1,
+                0,
+                0
+            ],
+            "entry": "scripts/main.js"
+        }
+    ],
+    "metadata": {
+        "authors": [
+            "Ovelhart"
+        ]
+    },
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.12.0"
+        },
+        {
+            "module_name": "@minecraft/server-ui",
+            "version": "2.4.0"
+        },
+        {
+            "uuid": "2899a0ae-c6ea-4d8c-a9b6-241543c45906",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+pack.name=Minerai de Rubis RP
+pack.description=Pack de ressources pour le minerai de rubis
+tile.rubyore:ruby_ore.name=Minerai de rubis
+item.rubyore:ruby_sword=Épée en rubis
+
+item.rubyore:ruby_boots=Bottes en rubis
+item.rubyore:ruby_chestplate=Plastron en rubis
+item.rubyore:ruby_helmet=Casque en rubis
+item.rubyore:ruby_leggings=Jambières en rubis
+
+item.rubyore:ruby=Rubis

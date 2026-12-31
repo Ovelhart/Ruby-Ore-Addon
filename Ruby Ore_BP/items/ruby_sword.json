@@ -1,0 +1,38 @@
+{
+    "format_version": "1.26.70",
+    "minecraft:item": {
+        "description": {
+            "identifier": "rubyore:ruby_sword",
+            "menu_category": {
+                "category": "equipment",
+                "group": "minecraft:itemGroup.name.sword"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "item.rubyore:ruby_sword"
+            },
+            "minecraft:icon": "rubyore:ruby_sword",
+            "minecraft:max_stack_size": 1,
+            "minecraft:hand_equipped": true,
+            "minecraft:durability": {
+                "max_durability": 1000
+            },
+            "minecraft:damage": 6,
+            "minecraft:enchantable": {
+                "slot": "sword",
+                "value": 14
+            },
+            "minecraft:repairable": {
+                "repair_items": [
+                    {
+                        "items": [
+                            "minecraft:iron_ingot"
+                        ],
+                        "repair_amount": "context.other->query.remaining_durability + 0.12 * context.other->query.max_durability"
+                    }
+                ]
+            }
+        }
+    }
+}

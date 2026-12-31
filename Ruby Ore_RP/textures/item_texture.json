@@ -1,0 +1,24 @@
+{
+    "resource_pack_name": "rubyore",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "rubyore:ruby": {
+            "textures": "textures/items/ruby"
+        },
+        "rubyore:ruby_helmet": {
+            "textures": "textures/items/ruby_helmet"
+        },
+        "rubyore:ruby_chestplate": {
+            "textures": "textures/items/ruby_chestplate"
+        },
+        "rubyore:ruby_leggings": {
+            "textures": "textures/items/ruby_leggings"
+        },
+        "rubyore:ruby_boots": {
+            "textures": "textures/items/ruby_boots"
+        },
+        "rubyore:ruby_sword": {
+            "textures": "textures/items/ruby_sword"
+        }
+    }
+}

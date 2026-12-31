@@ -1,0 +1,11 @@
+pack.name=Minerio Rubi RP
+pack.description=Pacote de recurso do Minerio Rubi
+tile.rubyore:ruby_ore.name=Minério de rubi
+item.rubyore:ruby_sword=Espada de Rubi
+
+item.rubyore:ruby_boots=Botas de Rubi
+item.rubyore:ruby_chestplate=Peitoral de Rubi
+item.rubyore:ruby_helmet=Capacete de Rubi
+item.rubyore:ruby_leggings=Calças de Rubi
+
+item.rubyore:ruby=Rubi

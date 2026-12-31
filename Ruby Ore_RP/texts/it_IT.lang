@@ -1,0 +1,11 @@
+pack.name=Minerale di Rubino RP
+pack.description=Pacchetto di risorse per il minerale di rubino
+tile.rubyore:ruby_ore.name=Minerale di rubino
+item.rubyore:ruby_sword=Spada di rubino
+
+item.rubyore:ruby_boots=Stivali di rubino
+item.rubyore:ruby_chestplate=Corazza di rubino
+item.rubyore:ruby_helmet=Elmo di rubino
+item.rubyore:ruby_leggings=Gambali di rubino
+
+item.rubyore:ruby=Rubino
